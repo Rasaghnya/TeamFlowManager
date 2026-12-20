@@ -1,0 +1,6 @@
+{
+  "name": "TeamFlow",
+  "description": "Project and team operations platform for planning projects, managing Kanban workflows, tracking deadlines, and collaborating across workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
