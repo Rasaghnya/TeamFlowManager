@@ -1,20 +1,81 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# TeamFlow – Project & Team Operations Platform
 
-# Run and deploy your AI Studio app
+TeamFlow is a modern project and team operations platform prototype designed to simplify project management, task tracking, and team collaboration.
 
-This contains everything you need to run your app locally.
+The platform provides a centralized workspace where teams can organize projects, manage tasks, monitor progress, and collaborate efficiently.
 
-View your app in AI Studio: https://ai.studio/apps/ae2eda18-bce7-42f6-9675-007a21c5189b
+## Features
 
-## Run Locally
+- **Dashboard:** Overview of projects, tasks, deadlines, and activities.
+- **Project Management:** Create, organize, and track projects.
+- **Task Management:** Manage tasks through a Kanban workflow.
+- **Team Management:** View team members and manage responsibilities.
+- **Calendar:** Track deadlines and important milestones.
+- **Activity Feed:** Monitor project and team activities.
+- **Reports & Analytics:** Visualize project progress and productivity.
+- **Settings:** Manage workspace and user preferences.
 
-**Prerequisites:**  Node.js
+## Technology Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide React
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Rasaghnya/TeamFlow-Reference.git
+```
+
+Navigate into the project:
+
+```bash
+cd TeamFlow-Reference
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Project Purpose
+
+This project serves as a frontend reference and prototype for developing a complete Project & Team Operations Platform.
+
+The planned full-stack architecture includes:
+
+- React + TypeScript for the frontend.
+- Django REST Framework for backend APIs.
+- PostgreSQL for database management.
+- JWT for authentication and authorization.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Project Status
+
+Frontend prototype – Under development.
+
+## License
+
+This project is currently maintained as a development and learning project.
